@@ -1,0 +1,16 @@
+```python
+import random
+
+def generate_random_list():
+    random_list = [random.randint(1, 100) for _ in range(10)]
+    return random_list
+
+def get_max_value(a_list):
+    return max(a_list)
+
+random_numbers = generate_random_list()
+max_value = get_max_value(random_numbers)
+
+print(f"Random numbers list: {random_numbers}")
+print(f"The maximum value in the list is: {max_value}")
+```
